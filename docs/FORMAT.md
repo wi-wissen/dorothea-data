@@ -173,6 +173,13 @@ How the build applies a run (all four directions):
   alone): a `main` or `more` sense of the other Wiktionary is carried over with its learner
   explanation as its gloss (`src: cur`); a lemma the input lacks gets an entry (`src.entry: cur`)
   when it has such senses.
+- **`first`** (entry level, optional): the id of the sense that opens the card. The sense moves
+  before the other senses of its kind (the `main` senses of a curated entry, the senses of an
+  uncurated one) after everything else of the runs is applied; the last run that names one wins.
+  A line may hold nothing else (`{"key": "fr:tarif:noun:1", "first": "frwikt-tarif-noun-2"}`,
+  the order runs `<lang>-order-…`): such a line curates nothing, the entry keeps its `src.cur`
+  and an uncurated entry stays uncurated. A sense that is `more`, `hide` or absent is reported
+  as unattached. `first` also applies to directions that are built without curation runs.
 - Entries without an edit are unchanged.
 
 Entry fields written by the build:
