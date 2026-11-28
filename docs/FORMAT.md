@@ -179,7 +179,10 @@ How the build applies a run (all four directions):
   A line may hold nothing else (`{"key": "fr:tarif:noun:1", "first": "frwikt-tarif-noun-2"}`,
   the order runs `<lang>-order-…`): such a line curates nothing, the entry keeps its `src.cur`
   and an uncurated entry stays uncurated. A sense that is `more`, `hide` or absent is reported
-  as unattached. `first` also applies to directions that are built without curation runs.
+  as unattached. `first` may be a list of ids, since the directions of a language hold
+  different senses: the first id that is on the card counts, and a list none of whose senses
+  is there is not reported. `first` also applies to directions that are built without
+  curation runs.
 - Entries without an edit are unchanged.
 
 Entry fields written by the build:
