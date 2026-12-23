@@ -49,6 +49,37 @@ Downloads are kept outside the repository.
   English Wiktionary (above) and of the German Wiktionary (`de-extract.jsonl.gz` above). Levels
   (`curation/levels/la.tsv`) are school stages, see `curation/runs/la-level-2026-10-24-a.md`.
 
+## Part-of-speech tagger (`tagger/`)
+
+`tagger/<lang>.tsv.gz` (de, en, fr, es) holds weights that tell the part of speech of a word in its
+sentence. They are learned from Universal Dependencies treebanks by `tools/tagger/train.py` of the
+Dorothea repository (averaged perceptron; the same input gives the same bytes) and contain
+single words, pairs of neighbouring words and word endings with a number per part of speech. The
+texts of the treebanks are **not** in this repository; they are downloaded at the commits below
+and checked against the checksums. Nothing from Heinrich is used.
+
+| Source | Version / dump date | Downloaded | File | SHA-256 |
+|---|---|---|---|---|
+| UD_German-GSD, https://github.com/UniversalDependencies/UD_German-GSD, CC BY-SA 4.0 (learned from) | UD 2.19, commit `81d8c3612a88f5867fd089e9c0a5466ef230078b` | 2026-12-23 | `de_gsd-ud-train.conllu` (19,637,803 bytes) | `6cb1b600029292fb7bf60531a1d6d7824544791d732c0f7abae8102a2ac337bf` |
+| UD_German-GSD, https://github.com/UniversalDependencies/UD_German-GSD, CC BY-SA 4.0 (settings chosen on it) | UD 2.19, commit `81d8c3612a88f5867fd089e9c0a5466ef230078b` | 2026-12-23 | `de_gsd-ud-dev.conllu` (904,919 bytes) | `01e8e674973592747ffe9a8c77fcf9d2f5936a8484e731ad4f76254318a8952c` |
+| UD_German-GSD, https://github.com/UniversalDependencies/UD_German-GSD, CC BY-SA 4.0 (measured on it) | UD 2.19, commit `81d8c3612a88f5867fd089e9c0a5466ef230078b` | 2026-12-23 | `de_gsd-ud-test.conllu` (1,206,749 bytes) | `595070aa50b706a91dc66f17c296f7a9a25cbc75269f177c27680fb1c21528ab` |
+| UD_English-EWT, https://github.com/UniversalDependencies/UD_English-EWT, CC BY-SA 4.0 (learned from) | UD 2.19, commit `6b021622f3ab7902730f313fa5955a8b8cdd52b8` | 2026-12-23 | `en_ewt-ud-train.conllu` (15,040,965 bytes) | `fa6b2c9fc048273ee52f9609bcdc5880df366b6b72847e01a353259ea78c2a37` |
+| UD_English-EWT, https://github.com/UniversalDependencies/UD_English-EWT, CC BY-SA 4.0 (settings chosen on it) | UD 2.19, commit `6b021622f3ab7902730f313fa5955a8b8cdd52b8` | 2026-12-23 | `en_ewt-ud-dev.conllu` (1,899,904 bytes) | `ebd876f58675824910a380e1c28145739856a0d595fc44851d577d0e7047f356` |
+| UD_English-EWT, https://github.com/UniversalDependencies/UD_English-EWT, CC BY-SA 4.0 (measured on it) | UD 2.19, commit `6b021622f3ab7902730f313fa5955a8b8cdd52b8` | 2026-12-23 | `en_ewt-ud-test.conllu` (1,901,339 bytes) | `5b5df91ca23677345b941dc58d81617753e0d2d8bee12094e2a25cead3c18973` |
+| UD_French-GSD, https://github.com/UniversalDependencies/UD_French-GSD, CC BY-SA 4.0 (learned from) | UD 2.19, commit `8759a998981de2e5e144d92c4fcdcee143ce99b2` | 2026-12-23 | `fr_gsd-ud-train.conllu` (25,775,984 bytes) | `3071c358be75f8c8c05cc3e676555d2307c2ecca710e4d35174a3d3bcb14d8b2` |
+| UD_French-GSD, https://github.com/UniversalDependencies/UD_French-GSD, CC BY-SA 4.0 (settings chosen on it) | UD 2.19, commit `8759a998981de2e5e144d92c4fcdcee143ce99b2` | 2026-12-23 | `fr_gsd-ud-dev.conllu` (2,595,547 bytes) | `09ee12adf242a1555fd9034c1002aefeefdf2fc36772d82f1100ec9130c14861` |
+| UD_French-GSD, https://github.com/UniversalDependencies/UD_French-GSD, CC BY-SA 4.0 (measured on it) | UD 2.19, commit `8759a998981de2e5e144d92c4fcdcee143ce99b2` | 2026-12-23 | `fr_gsd-ud-test.conllu` (729,227 bytes) | `3c79747e673809587088e2e3f62927aa050b1b7944eb7d6e7ffc2a2f4a0eb6aa` |
+| UD_Spanish-AnCora, https://github.com/UniversalDependencies/UD_Spanish-AnCora, CC BY 4.0 (learned from) | UD 2.19, commit `bdb41b5f95db8e0a64217fcb8d15cd3ad38c34db` | 2026-12-23 | `es_ancora-ud-train.conllu` (43,123,656 bytes) | `acb96e0b3d28d8ae0288e0fb0a2d5243bd352c86bcecc0773deef5f40e612f83` |
+| UD_Spanish-AnCora, https://github.com/UniversalDependencies/UD_Spanish-AnCora, CC BY 4.0 (settings chosen on it) | UD 2.19, commit `bdb41b5f95db8e0a64217fcb8d15cd3ad38c34db` | 2026-12-23 | `es_ancora-ud-dev.conllu` (5,123,631 bytes) | `83033c89b18594a8c7d1571a0f259721714fd989974ca51bd9776bc69faba40c` |
+| UD_Spanish-AnCora, https://github.com/UniversalDependencies/UD_Spanish-AnCora, CC BY 4.0 (measured on it) | UD 2.19, commit `bdb41b5f95db8e0a64217fcb8d15cd3ad38c34db` | 2026-12-23 | `es_ancora-ud-test.conllu` (5,125,757 bytes) | `4d74d95cfe5a53eacaa7adf3b7ae6ef76a7df9806fd519113e25d74c43ad2b9c` |
+
+- **Licence**: the weights are published under CC BY-SA 4.0. The German, English and French
+  treebanks are CC BY-SA 4.0 (`LICENSE.txt` at the commits above; for the two GSD treebanks
+  Google dropped the earlier "NC" condition, see their README). The Spanish one is CC BY 4.0
+  (`LICENSE.txt`; its README names the change from the earlier GNU licence,
+  https://doi.org/10.5281/zenodo.4762030).
+- **Credit**: the `# attribution:` line of each file; the packs built from it carry it on.
+
 ## Real-text development set (`testing/realtext/`)
 
 Passages of human-written text for measuring coverage; not imported into the dictionary. The

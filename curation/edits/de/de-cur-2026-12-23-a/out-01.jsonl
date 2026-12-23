@@ -1,0 +1,3 @@
+{"key": "de:jeder:pron:1", "senses": [{"id": "dewikt-jeder-pron-2", "show": "main", "fr_add": ["chaque", "chacun"], "dirs": ["de-fr"]}, {"id": "dewikt-jeder-pron-2", "show": "main", "es_add": ["cada", "cada uno"], "dirs": ["de-es"]}]}
+{"key": "de:weit:adj:1", "senses": [{"id": "dewikt-weit-adj-2", "show": "main", "fr_keep": ["lointain"], "fr_add": ["éloigné"], "dirs": ["de-fr"]}]}
+{"key": "de:erfüllen:verb:1", "senses": [{"id": "dewikt-erfüllen-verb-2", "show": "main", "es_add": ["cumplir"], "dirs": ["de-es"]}]}

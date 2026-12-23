@@ -1,0 +1,30 @@
+{"key": "en:the:det:1", "senses": [{"id": "en-the-en-article-AycqjmRw", "show": "main", "fr_keep": ["le"], "fr_add": ["la"], "dirs": ["en-fr"]}, {"id": "en-the-en-article-AycqjmRw", "show": "main", "es_keep": ["el"], "es_add": ["la"], "dirs": ["en-es"]}]}
+{"key": "en:a:det:1", "senses": [{"id": "en-a-en-article-Felbo9OT", "show": "main", "es_keep": ["un"], "es_add": ["una"], "dirs": ["en-es"]}]}
+{"key": "en:he:pron:1", "senses": [{"id": "en-he-en-pron-qDTzJuru", "show": "main", "fr_add": ["il"], "dirs": ["en-fr"]}]}
+{"key": "en:first:adj:1", "senses": [{"id": "en-first-en-adj-2CXGUIGz", "show": "main", "fr_drop": ["avant toutes choses"], "fr_add": ["premier"], "dirs": ["en-fr"]}]}
+{"key": "en:good:adj:1", "senses": [{"id": "en-good-en-adj-KLboqsqy", "show": "main", "fr_drop": ["bon m"], "fr_add": ["bon"], "dirs": ["en-fr"]}, {"id": "en-good-en-adj-E1xge8mP", "show": "main", "fr_drop": ["bon m"], "fr_add": ["bon"], "dirs": ["en-fr"]}]}
+{"key": "en:condition:noun:1", "senses": [{"id": "en-condition-en-noun-64L8a0ri", "show": "main", "fr_add": ["la condition"], "dirs": ["en-fr"]}]}
+{"key": "en:kind:adj:1", "senses": [{"id": "en-kind-en-adj-5LN71vnS", "show": "main", "fr_drop": ["débonnaire"], "fr_add": ["gentil", "aimable"], "dirs": ["en-fr"]}]}
+{"key": "en:particular:adj:1", "senses": [{"id": "en-particular-en-adj-glAil44w", "show": "main", "fr_add": ["particulier"], "dirs": ["en-fr"]}]}
+{"key": "en:true:adj:1", "senses": [{"id": "en-true-en-adj-oG2dNqRy", "show": "main", "fr_add": ["vrai"], "dirs": ["en-fr"]}]}
+{"key": "en:primary:adj:1", "senses": [{"id": "en-primary-en-adj-NmQkQgmX", "show": "main", "fr_drop": ["prioritaire f/m"], "fr_add": ["principal"], "dirs": ["en-fr"]}]}
+{"key": "en:past:prep:1", "senses": [{"id": "en-past-en-prep-xtzX9wFJ", "show": "main", "fr_drop": ["derrière"], "fr_add": ["après"], "dirs": ["en-fr"]}, {"id": "en-past-en-prep-AYNUmbKE", "show": "main", "fr_keep": ["après"], "fr_add": ["au-delà de", "devant"], "dirs": ["en-fr"]}]}
+{"key": "en:assessment:noun:1", "senses": [{"id": "en-assessment-en-noun-8-Whq-EN", "show": "main", "fr_keep": ["l'évaluation"], "dirs": ["en-fr"]}]}
+{"key": "en:legislation:noun:1", "senses": [{"id": "en-legislation-en-noun-vaoB4ase", "show": "main", "fr_add": ["la législation"], "dirs": ["en-fr"]}]}
+{"key": "en:fear:verb:1", "senses": [{"id": "en-fear-en-verb-en:feel_fear_about__something_", "show": "main", "fr_add": ["craindre", "avoir peur de"], "dirs": ["en-fr"]}]}
+{"key": "en:county:noun:1", "senses": [{"id": "en-county-en-noun-yB1I9pER", "show": "main", "fr_keep": ["le comté"], "fr_drop": ["la département"], "dirs": ["en-fr"]}]}
+{"key": "en:think:verb:1", "senses": [{"id": "en-think-en-verb-ctRAwtYf", "show": "main", "fr_keep": ["penser", "croire", "trouver"], "dirs": ["en-fr"]}]}
+{"key": "en:stop:verb:1", "senses": [{"id": "en-stop-en-verb-GpxChHxi", "show": "main", "fr_keep": ["arrêter", "s'arrêter", "cesser"], "dirs": ["en-fr"]}]}
+{"key": "en:against:prep:1", "senses": [{"id": "en-against-en-prep-wxySrVFM", "show": "main", "es_keep": ["contra", "en contra de"], "es_drop": ["enfrente de", "en pugna de", "al opósito de", "en contrario de"], "dirs": ["en-es"]}]}
+{"key": "en:get:verb:1", "senses": [{"id": "en-get-en-verb-tlATRxFq", "show": "main", "es_drop": ["tocarle", "competerle", "corresponderle"], "es_add": ["recibir", "obtener"], "dirs": ["en-es"]}]}
+{"key": "en:find:verb:1", "senses": [{"id": "en-find-en-verb-UsHR673T", "show": "main", "es_drop": ["golpear"], "es_add": ["encontrar", "hallar"], "dirs": ["en-es"]}]}
+{"key": "en:rest:verb:1", "senses": [{"id": "en-rest-en-verb-RCytWAuY", "show": "main", "es_drop": ["permanecer"], "es_add": ["descansar"], "dirs": ["en-es"]}]}
+{"key": "en:lot:noun:1", "senses": [{"id": "en-lot-en-noun-sfeWS4O6", "show": "main", "es_drop": ["el disparate", "la burrada"], "es_add": ["el montón"], "dirs": ["en-es"]}]}
+{"key": "en:girl:noun:1", "senses": [{"id": "en-girl-en-noun-en:Q3031", "show": "main", "es_drop": ["el/la niño"], "es_add": ["la niña", "la chica"], "dirs": ["en-es"]}]}
+{"key": "en:enter:verb:1", "senses": [{"id": "en-enter-en-verb-nrQAU3Yd", "show": "main", "es_add": ["entrar"], "dirs": ["en-es"]}]}
+{"key": "en:join:verb:1", "senses": [{"id": "en-join-en-verb-VN-A4hvZ", "show": "main", "es_drop": ["aunarse", "coligarse", "coaligarse"], "es_add": ["unirse a", "hacerse socio de"], "dirs": ["en-es"]}]}
+{"key": "en:connection:noun:1", "senses": [{"id": "en-connection-en-noun-Qdw5HXZr", "show": "main", "es_add": ["la conexión"], "dirs": ["en-es"]}]}
+{"key": "en:online:adj:1", "senses": [{"id": "en-online-en-adj-hF7L5FNH", "show": "main", "es_drop": ["internetero"], "es_add": ["en línea", "por internet"], "dirs": ["en-es"]}]}
+{"key": "en:bit:noun:1", "senses": [{"id": "en-bit-en-noun-1CNW4PXa", "show": "main", "es_keep": ["el pedacito", "el trocito"], "es_drop": ["la grisma", "el colmo", "el pedacico", "el trocico"], "es_add": ["el poco"], "dirs": ["en-es"]}]}
+{"key": "en:basis:noun:1", "senses": [{"id": "en-basis-en-noun-O13UGGL~", "show": "main", "es_drop": ["la basa", "el fuste", "el basamento", "el/la basis"], "es_add": ["la base", "el fundamento"], "dirs": ["en-es"]}]}
+{"key": "en:establish:verb:1", "senses": [{"id": "en-establish-en-verb-gMP-o~by", "show": "main", "es_keep": ["establecer"], "es_drop": ["condir"], "es_add": ["fundar"], "dirs": ["en-es"]}]}
