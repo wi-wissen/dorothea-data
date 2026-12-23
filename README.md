@@ -19,6 +19,7 @@ level and topic lists (`curation/levels/`, `curation/topics.tsv`) are licensed u
 | [Wikidata lexemes](https://www.wikidata.org/wiki/Wikidata:Lexicographical_data) | linking senses and translations | CC0 1.0 |
 | [Open English WordNet](https://en-word.net/) | English sense groups and synonyms | CC BY 4.0 |
 | [OdeNet](https://github.com/hdaSprachtechnologie/odenet) | German sense groups and synonyms | CC BY-SA 4.0 |
+| [Universal Dependencies](https://universaldependencies.org/) treebanks (German GSD, English EWT, French GSD, Spanish AnCora) | weights of the part-of-speech tagger (`tagger/`); no text of them is here | CC BY-SA 4.0, Spanish CC BY 4.0 |
 | Dorothea's own curation | unified glosses, corrections | CC BY-SA 4.0 |
 | Dorothea's own CEFR and topic lists | level and topics per headword | CC BY 4.0 |
 
@@ -32,6 +33,8 @@ If you reuse this data, credit it like this:
 > Contains material from Wiktionary (https://www.wiktionary.org/, CC BY-SA 4.0; authors listed in
 > each page's history), Wikidata (CC0), Open English WordNet (CC BY 4.0) and OdeNet (CC BY-SA 4.0).
 
+The files of `tagger/` carry their own credit line (`# attribution:`).
+
 Each entry records which source each field came from, so that every page can be traced back.
 
 ## Planned layout
@@ -41,6 +44,7 @@ SOURCES.md          versions, dates and checksums of all imported sources
 docs/FORMAT.md      the entry format
 docs/METHOD.md      how the data is made, including AI curation runs
 curation/           Dorothea's own layer: corrections, unified glosses, CEFR levels, topics
+tagger/             learned weights of the part-of-speech tagger, one file per language
 ```
 
 The full normalised dictionary is generated from the sources plus `curation/` and published as
